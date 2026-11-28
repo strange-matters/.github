@@ -1,0 +1,20 @@
+version: 2
+updates:
+  # GitHub Actions, weekly. Stale action majors are a real failure mode: GitHub has hard-failed
+  # deprecated versions before, which breaks a workflow nobody has touched in months.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Etc/UTC
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+    cooldown:
+      default-days: 7
+    # Conventional Commit titles: build(deps): ….
+    commit-message:
+      prefix: build
+      include: scope

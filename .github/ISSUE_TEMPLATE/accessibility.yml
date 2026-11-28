@@ -1,0 +1,52 @@
+name: Accessibility barrier
+description: Something in the app is hard or impossible to use with the settings or assistive technology you rely on.
+type: Bug
+labels: [accessibility]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. We treat an accessibility barrier as a bug. Issues are public, so leave out personal details you'd rather not share.
+  - type: textarea
+    id: trying-to-do
+    attributes:
+      label: What were you trying to do?
+      placeholder: Open an article from Home and read it with VoiceOver.
+    validations:
+      required: true
+  - type: textarea
+    id: what-got-in-the-way
+    attributes:
+      label: What got in the way?
+    validations:
+      required: true
+  - type: dropdown
+    id: settings
+    attributes:
+      label: Settings or assistive technology you use
+      description: Pick any that apply.
+      multiple: true
+      options:
+        - VoiceOver
+        - Voice Control
+        - Switch Control
+        - Larger Text (Dynamic Type)
+        - Bold Text
+        - Increase Contrast
+        - Reduce Motion
+        - Dark mode
+        - Zoom
+        - A hardware keyboard
+        - Something else (say which below)
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: iPhone 17 Pro, iOS 27.2
+    validations:
+      required: true
+  - type: textarea
+    id: anything-else
+    attributes:
+      label: Anything else
+      description: Other settings you use, screenshots or a screen recording, or how you'd expect it to work.

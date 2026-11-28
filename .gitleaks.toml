@@ -1,0 +1,4 @@
+# gitleaks config: the default rules, plus reviewed false positives.
+# Every allowlist entry needs a reason. Never allowlist a whole file or path on its own.
+[extend]
+useDefault = true

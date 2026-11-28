@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in the app doesn't work as it should.
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting this. Issues are public, so leave out personal details and account information. For a security problem, follow the [security policy](https://github.com/Strange-Matters/.github/blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you saw, and what you expected to see instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      description: If you know them.
+      placeholder: |
+        1. Open …
+        2. Tap …
+        3. …
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: iPhone 17 Pro, iOS 27.2
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: TestFlight shows it under the app's name.
+  - type: upload
+    id: screenshots
+    attributes:
+      label: Screenshots or a screen recording
+      description: If you have any.

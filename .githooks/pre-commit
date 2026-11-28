@@ -1,0 +1,12 @@
+#!/bin/sh
+# Blocks a commit whose staged changes contain a secret. CI runs the same check on every
+# push; this catches it before the secret ever leaves your machine.
+#
+# Enable once per clone:   git config core.hooksPath .githooks
+# Needs gitleaks locally:  brew install gitleaks
+# Skip in an emergency:    git commit --no-verify  (CI will still check)
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "pre-commit: gitleaks not installed (brew install gitleaks); skipping local secret scan." >&2
+  exit 0
+fi
+exec gitleaks git --pre-commit --staged --redact --no-banner --exit-code 1

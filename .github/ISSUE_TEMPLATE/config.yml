@@ -1,0 +1,14 @@
+# Kept true on purpose: if a form ever fails validation, people without write access lose every
+# way to open an issue. These forms are also the default for the org's private repos, which have
+# none of their own.
+blank_issues_enabled: true
+contact_links:
+  - name: Pitch or submit writing
+    url: https://strangematters.coop/submissions/
+    about: Submissions go to the magazine's editors, as their Submissions page describes.
+  - name: Articles, subscriptions and print orders
+    url: https://strangematters.coop/
+    about: The magazine handles these on its website.
+  - name: Report a security vulnerability
+    url: https://github.com/Strange-Matters/.github/security/advisories/new
+    about: Report it privately. Never open a public issue for one.
